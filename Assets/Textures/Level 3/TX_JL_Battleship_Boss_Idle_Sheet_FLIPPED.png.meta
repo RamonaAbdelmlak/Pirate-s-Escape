@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: 09f6053db400a1d449f21855fa3c843e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5145965579401921702
+    second: TX_JL_Battleship_Boss_Idle_Sheet_FLIPPED_0
+  - first:
+      213: -2855042167055037369
+    second: TX_JL_Battleship_Boss_Idle_Sheet_FLIPPED_1
+  - first:
+      213: -2297244174669093360
+    second: TX_JL_Battleship_Boss_Idle_Sheet_FLIPPED_2
+  - first:
+      213: 5333263095595602876
+    second: TX_JL_Battleship_Boss_Idle_Sheet_FLIPPED_3
+  - first:
+      213: 68444788807619034
+    second: TX_JL_Battleship_Boss_Idle_Sheet_FLIPPED_4
+  - first:
+      213: 3140587825349772814
+    second: TX_JL_Battleship_Boss_Idle_Sheet_FLIPPED_5
+  - first:
+      213: -7417155684376058859
+    second: TX_JL_Battleship_Boss_Idle_Sheet_FLIPPED_6
+  - first:
+      213: -1573774929559464140
+    second: TX_JL_Battleship_Boss_Idle_Sheet_FLIPPED_7
+  - first:
+      213: -6264589937392881969
+    second: TX_JL_Battleship_Boss_Idle_Sheet_FLIPPED_8
+  - first:
+      213: 8689534383788465768
+    second: TX_JL_Battleship_Boss_Idle_Sheet_FLIPPED_9
+  - first:
+      213: 8920093683512469104
+    second: TX_JL_Battleship_Boss_Idle_Sheet_FLIPPED_10
+  - first:
+      213: 2966335594018250485
+    second: TX_JL_Battleship_Boss_Idle_Sheet_FLIPPED_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: TX_JL_Battleship_Boss_Idle_Sheet_FLIPPED_0
+      rect:
+        serializedVersion: 2
+        x: 210
+        y: 0
+        width: 291
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b7c5de19bd598b0800000000000000
+      internalID: -5145965579401921702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TX_JL_Battleship_Boss_Idle_Sheet_FLIPPED_1
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 0
+        width: 291
+        height: 288
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74c4ce5964ad068d0800000000000000
+      internalID: -2855042167055037369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TX_JL_Battleship_Boss_Idle_Sheet_FLIPPED_2
+      rect:
+        serializedVersion: 2
+        x: 1210
+        y: 0
+        width: 291
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 016638e289c8e10e0800000000000000
+      internalID: -2297244174669093360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TX_JL_Battleship_Boss_Idle_Sheet_FLIPPED_3
+      rect:
+        serializedVersion: 2
+        x: 1710
+        y: 0
+        width: 291
+        height: 283
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb31da2578e830a40800000000000000
+      internalID: 5333263095595602876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TX_JL_Battleship_Boss_Idle_Sheet_FLIPPED_4
+      rect:
+        serializedVersion: 2
+        x: 2210
+        y: 0
+        width: 291
+        height: 283
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad1da9b3c2a23f000800000000000000
+      internalID: 68444788807619034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TX_JL_Battleship_Boss_Idle_Sheet_FLIPPED_5
+      rect:
+        serializedVersion: 2
+        x: 2710
+        y: 0
+        width: 291
+        height: 279
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e06c3e3dcfb959b20800000000000000
+      internalID: 3140587825349772814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TX_JL_Battleship_Boss_Idle_Sheet_FLIPPED_6
+      rect:
+        serializedVersion: 2
+        x: 3210
+        y: 0
+        width: 291
+        height: 284
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 514eefce338f01990800000000000000
+      internalID: -7417155684376058859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TX_JL_Battleship_Boss_Idle_Sheet_FLIPPED_7
+      rect:
+        serializedVersion: 2
+        x: 3710
+        y: 0
+        width: 291
+        height: 286
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 437513f2a04d82ae0800000000000000
+      internalID: -1573774929559464140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TX_JL_Battleship_Boss_Idle_Sheet_FLIPPED_8
+      rect:
+        serializedVersion: 2
+        x: 4210
+        y: 0
+        width: 291
+        height: 288
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcee536a4a4bf09a0800000000000000
+      internalID: -6264589937392881969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TX_JL_Battleship_Boss_Idle_Sheet_FLIPPED_9
+      rect:
+        serializedVersion: 2
+        x: 4710
+        y: 0
+        width: 291
+        height: 290
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86e1141ab7d679870800000000000000
+      internalID: 8689534383788465768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TX_JL_Battleship_Boss_Idle_Sheet_FLIPPED_10
+      rect:
+        serializedVersion: 2
+        x: 5210
+        y: 0
+        width: 291
+        height: 291
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07667f8c1f98acb70800000000000000
+      internalID: 8920093683512469104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TX_JL_Battleship_Boss_Idle_Sheet_FLIPPED_11
+      rect:
+        serializedVersion: 2
+        x: 5710
+        y: 0
+        width: 290
+        height: 296
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fe1e06a18a8a2920800000000000000
+      internalID: 2966335594018250485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      TX_JL_Battleship_Boss_Idle_Sheet_FLIPPED_0: -5145965579401921702
+      TX_JL_Battleship_Boss_Idle_Sheet_FLIPPED_1: -2855042167055037369
+      TX_JL_Battleship_Boss_Idle_Sheet_FLIPPED_10: 8920093683512469104
+      TX_JL_Battleship_Boss_Idle_Sheet_FLIPPED_11: 2966335594018250485
+      TX_JL_Battleship_Boss_Idle_Sheet_FLIPPED_2: -2297244174669093360
+      TX_JL_Battleship_Boss_Idle_Sheet_FLIPPED_3: 5333263095595602876
+      TX_JL_Battleship_Boss_Idle_Sheet_FLIPPED_4: 68444788807619034
+      TX_JL_Battleship_Boss_Idle_Sheet_FLIPPED_5: 3140587825349772814
+      TX_JL_Battleship_Boss_Idle_Sheet_FLIPPED_6: -7417155684376058859
+      TX_JL_Battleship_Boss_Idle_Sheet_FLIPPED_7: -1573774929559464140
+      TX_JL_Battleship_Boss_Idle_Sheet_FLIPPED_8: -6264589937392881969
+      TX_JL_Battleship_Boss_Idle_Sheet_FLIPPED_9: 8689534383788465768
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

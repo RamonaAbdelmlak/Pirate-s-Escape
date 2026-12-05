@@ -4,6 +4,8 @@ using UnityEngine;
 public class SCR_Player_Wait : MonoBehaviour
 {
     public SCR_Player_Movement playerMovement;
+    public SCR_Stamina_Bar staminaBar;
+    public float refillWaitTime;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -29,5 +31,12 @@ public class SCR_Player_Wait : MonoBehaviour
         yield return new WaitForSeconds(1f);
         playerMovement.canMove = true;
         playerMovement.canDash = true;
+    }
+    public IEnumerator RefillWait()
+    {
+        // yield return new WaitForSeconds(refillWaitTime);
+        staminaBar.canRefill = false;
+        yield return new WaitForSeconds(refillWaitTime);
+        staminaBar.canRefill = true;
     }
 }

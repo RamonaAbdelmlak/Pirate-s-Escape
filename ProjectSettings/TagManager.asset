@@ -7,6 +7,8 @@ TagManager:
   - Floor
   - Platform
   - Bullet
+  - Enemy
+  - Game View
   layers:
   - Default
   - TransparentFX

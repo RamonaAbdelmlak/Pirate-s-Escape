@@ -5,6 +5,7 @@ using UnityEngine.SceneManagement;
 public class SCR_Scene_Management : MonoBehaviour
 {
     public int sceneToLoad = 1;
+    public float waitTime = 2f;
     public string tagCheck = "Floor";
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -26,7 +27,7 @@ public class SCR_Scene_Management : MonoBehaviour
     }
     public IEnumerator ReloadScene()
     {
-        yield return new WaitForSeconds(2f);
+        yield return new WaitForSeconds(waitTime);
         SceneManager.LoadScene(sceneToLoad);
     }
 }

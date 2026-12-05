@@ -20,12 +20,16 @@ public class SCR_Enemy_Shot : MonoBehaviour
             Destroy(gameObject);
         }
     }
-    private void OnCollisionEnter2D(Collision2D collision)
+    private void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.gameObject.CompareTag("Player"))
         {
             collision.gameObject.GetComponent<SCR_Player_Health>().TakeDamage(10);
+            Destroy(gameObject);
         }
-        Destroy(gameObject);
+        if (collision.gameObject.CompareTag("Game View"))
+        {
+            Destroy(gameObject);
+        }
     }
 }

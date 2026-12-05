@@ -16,6 +16,7 @@ public class SCR_Player_Movement : MonoBehaviour
     public SCR_Player_Wait playerWait;
     public float lastDirection = 1;
     public SCR_Player_Anim playerAnim;
+    public SCR_Stamina_Bar staminaBar;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -107,6 +108,7 @@ public class SCR_Player_Movement : MonoBehaviour
                 {
                     playerAnim.PlayAnimation("Dash Left");
                 }
+                staminaBar.currentStamina = 0;
                 StartCoroutine(playerWait.Dash());
             }
         }

@@ -13,12 +13,16 @@ public class SCR_Player_Shot : MonoBehaviour
     {
         
     }
-    private void On(Collision2D collision)
+    private void OnCollisionEnter2D(Collision2D collision)
     {
         if (collision.gameObject.CompareTag("Enemy"))
         {
-            collision.gameObject.GetComponent<SCR_Enemy_Health>().TakeDamage(10);
+            collision.gameObject.GetComponent<SCR_Enemy_Health>().TakeDamage(10f);
+            Destroy(gameObject);
         }
-        Destroy(gameObject);
+        if (collision.gameObject.CompareTag("Game View"))
+        {
+            Destroy(gameObject);
+        }
     }
 }

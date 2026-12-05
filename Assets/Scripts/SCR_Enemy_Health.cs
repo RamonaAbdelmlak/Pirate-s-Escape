@@ -2,8 +2,8 @@ using UnityEngine;
 
 public class SCR_Enemy_Health : MonoBehaviour
 {
-    public int maxHealth = 50;
-    public int currentHealth;
+    public float maxHealth = 50;
+    public float currentHealth;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -15,17 +15,17 @@ public class SCR_Enemy_Health : MonoBehaviour
     {
         Death();
     }
-    public void TakeDamage(int damage)
+    public void TakeDamage(float damage)
     {
         currentHealth -= damage;
     }
-    private void OnTriggerEnter2D(Collider2D collision)
-    {
-        if (collision.gameObject.CompareTag("Bullet"))
-        {
-            TakeDamage(10);
-        }
-    }
+    // private void OnTriggerEnter2D(Collider2D collision)
+    // {
+    //     if (collision.gameObject.CompareTag("Bullet"))
+    //     {
+    //         TakeDamage(10);
+    //     }
+    // }
     public void Death()
     {
         if (currentHealth <= 0)
